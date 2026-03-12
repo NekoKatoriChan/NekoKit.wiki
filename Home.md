@@ -1,1 +1,3 @@
-Welcome to the NekoKit wiki!
+Welcome to NekoKit! 
+
+
